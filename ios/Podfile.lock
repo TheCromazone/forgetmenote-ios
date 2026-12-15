@@ -66,9 +66,9 @@ PODS:
   - nanopb/decode (3.30910.0)
   - nanopb/encode (3.30910.0)
   - PromisesObjC (2.4.0)
-  - RevenueCat (5.74.0)
-  - RevenueCatUI (5.74.0):
-    - RevenueCat (= 5.74.0)
+  - RevenueCat (5.106.0)
+  - RevenueCatUI (5.106.0):
+    - RevenueCat (= 5.106.0)
 
 DEPENDENCIES:
   - GoogleMLKit/ImageLabeling
@@ -112,8 +112,8 @@ SPEC CHECKSUMS:
   MLKitVisionKit: 316cd349468797ef4e7fd785bf658ca838984de3
   nanopb: fad817b59e0457d11a5dfbde799381cd727c1275
   PromisesObjC: f5707f49cb48b9636751c5b2e7d227e43fba9f47
-  RevenueCat: efcd02bf9b14ffce229e57dc6863a2513136b9ca
-  RevenueCatUI: c0eba5eccdd3eedd3d69ce8d552a445ebe62eff0
+  RevenueCat: e4aa063c471930257e5ca37ea9179b96d2e23512
+  RevenueCatUI: 607bcacd604181707977ad2adb77332e5c60624f
 
 PODFILE CHECKSUM: b832df9bafc5e92fe841ebc0ef6a807ab7ab26f7
 
